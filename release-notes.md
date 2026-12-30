@@ -22,6 +22,7 @@
 
 ### Internal
 
+* ⬆ Bump the github-actions group across 1 directory with 5 updates. PR [#443](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/443) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the github-actions group across 1 directory with 3 updates. PR [#438](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/438) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * 👷 Migrate automatic labels to Latest Changes. PR [#436](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/436) by [@tiangolo](https://github.com/tiangolo).
 * 👷 Remove legacy label check. PR [#434](https://github.com/tiangolo/uwsgi-nginx-flask-docker/pull/434) by [@tiangolo](https://github.com/tiangolo).
